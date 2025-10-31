@@ -1,0 +1,16 @@
+Camiseta Branca # CAM001 # Camiseta # 200.0 # 50
+Camiseta Preta # CAM002 # Camiseta # 59.90 # 30
+Camiseta Vermelha # CAM003 # Camiseta # 54.90 # 40
+Calça Jeans Azul # CAL001 # Calça # 129.90 # 20
+Calça Legging # CAL002 # Calça # 89.90 # 40
+Short Jeans # CAL003 # Calça # 79.90 # 25
+Vestido Floral # VET001 # Vestido # 149.90 # 15
+Vestido Preto # VET002 # Vestido # 159.90 # 10
+Vestido Azul # VET003 # Vestido # 139.90 # 18
+Jaqueta Jeans # JAQ001 # Jaqueta # 249.90 # 12
+Jaqueta Couro # JAQ002 # Jaqueta # 399.90 # 8
+Sapato Social Preto # SAP001 # Sapato # 199.90 # 25
+Tênis Casual Branco # SAP002 # Sapato # 179.90 # 35
+Boné Preto # AC001 # Acessório # 39.90 # 60
+Cinto Marrom # AC002 # Acessório # 59.90 # 45
+Meia Branca # AC003 # Acessório # 19.90 # 100
